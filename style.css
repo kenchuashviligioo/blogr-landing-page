@@ -1,0 +1,173 @@
+/* ფონტები */
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  background-color: #fafafa;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 63px 161px 0 161px;
+  background-color: #ff6d66;
+  border-bottom-left-radius: 100px;
+}
+
+nav {
+  display: flex;
+}
+.header-left {
+  display: flex;
+  gap: 64px;
+  align-items: center;
+}
+.header-right {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  margin-left: auto;
+}
+header {
+  /* margin: 63px 161px 0 167px; */
+}
+.header-left > ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+.header-left > ul > li > a {
+  text-decoration: none;
+  color: #fff;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.login-button {
+  color: #ffdad8;
+  text-align: right;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.signup-button {
+  width: 137px;
+  height: 48px;
+  border-radius: 28px;
+  background-color: #ffffff;
+  border: none;
+}
+.signup-button > a {
+  color: #ff505c;
+  text-align: right;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 123px;
+  background-color: #ff6d66;
+  padding-bottom: 155px;
+}
+.top > h1 {
+  color: #fff;
+  text-align: center;
+  font-family: "Overpass", sans-serif;
+  font-size: 64px;
+  font-weight: 600;
+  letter-spacing: -1.92px;
+}
+.top > p {
+  color: #fff;
+  text-align: center;
+  font-family: "Overpass Light";
+  font-size: 20px;
+  font-weight: 400;
+}
+.top-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 43px;
+}
+#top-button1 {
+  padding: 15px 16px 15px 17px;
+  border-radius: 28px;
+  background-color: #fff;
+  text-decoration: none;
+  color: #ff505c;
+  text-align: right;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+#top-button2 {
+  padding: 15px 24px 15px 25px;
+  border-radius: 28px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-align: right;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.top-middle {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.top-middle-left {
+  width: 50%;
+}
+.top-1 > h2 {
+  color: #1f3e5a;
+  text-align: center;
+  font-family: "Overpass SemiBold";
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: -1.2px;
+  margin-top: 150px;
+  margin-bottom: 93px;
+}
+#middle-title {
+  color: #1f3e5a;
+  font-family: "Overpass SemiBold";
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 28px;
+}
+#middle-p {
+  color: #4c5862;
+  font-family: "Overpass Light";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: 0.5px;
+  width: 540px;
+}
+.top-middle-left {
+  margin-left: 165px;
+  display: flex;
+  flex-direction: column;
+}
+.top-middle-left-top {
+  margin-bottom: 64px;
+}
+#editor-img {
+  position: relative;
+  top: 0;
+  right: -275px;
+}
